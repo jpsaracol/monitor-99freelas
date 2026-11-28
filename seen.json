@@ -1,28 +1,4 @@
 {
- "800096": {
-  "visto": 1795289975,
-  "titulo": "Pentest whitebox de plataforma SaaS (web, API e app) - trimestral"
- },
- "800086": {
-  "visto": 1795289975,
-  "titulo": "Sistema de tiro em linha para UE5"
- },
- "800084": {
-  "visto": 1795289975,
-  "titulo": "Atualização de jogo de blocos - 1ª etapa"
- },
- "800076": {
-  "visto": 1795289975,
-  "titulo": "Sistema de segurança industrial com IA"
- },
- "800083": {
-  "visto": 1795289975,
-  "titulo": "Desenvolver jogo para protótipo de RPG (3D ou 2D)"
- },
- "800072": {
-  "visto": 1795289975,
-  "titulo": "Retomada e finalização de sistema web para pizzaria"
- },
  "800112": {
   "visto": 1795305376,
   "titulo": "Integração do WooCommerce com Infinity Pay"
@@ -398,5 +374,45 @@
  "801650": {
   "visto": 1795870030,
   "titulo": "Instalar o app e integrar IA, WhatsApp, site e Instagram"
+ },
+ "801737": {
+  "visto": 1795898869,
+  "titulo": "SIMULADOR ONLINE PARA LOJAS DE CARRO"
+ },
+ "801734": {
+  "visto": 1795898869,
+  "titulo": "App para plano odontológico"
+ },
+ "801730": {
+  "visto": 1795898869,
+  "titulo": "Criação de site Gabsativista"
+ },
+ "801712": {
+  "visto": 1795898869,
+  "titulo": "API e integração do ChatGPT com a Shopee"
+ },
+ "801704": {
+  "visto": 1795898869,
+  "titulo": "Desenvolvimento de aplicativo para hub de inovação de faculdade de Direito"
+ },
+ "801695": {
+  "visto": 1795898869,
+  "titulo": "Atualização WordPress e integração com ferramentas de marketing digital"
+ },
+ "801688": {
+  "visto": 1795898869,
+  "titulo": "Configuração de site no Wix"
+ },
+ "801681": {
+  "visto": 1795898869,
+  "titulo": "Plataforma de questões para concurso"
+ },
+ "801671": {
+  "visto": 1795898869,
+  "titulo": "Landing page para infoprodutos e marketing digital"
+ },
+ "801668": {
+  "visto": 1795898869,
+  "titulo": "Site para marca de residências de alto padrão no Rio e em Atenas"
  }
 }
