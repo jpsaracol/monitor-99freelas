@@ -1,8 +1,4 @@
 {
- "800158": {
-  "visto": 1795358215,
-  "titulo": "Criação de site na área política"
- },
  "800222": {
   "visto": 1795380604,
   "titulo": "Desenvolvimento de chatbot com IA Claude para o TikTok"
@@ -414,5 +410,21 @@
  "801775": {
   "visto": 1795946276,
   "titulo": "Criação e instalação de landing page"
+ },
+ "801824": {
+  "visto": 1795977513,
+  "titulo": "Extensão para Google Chrome (Manifest V3)"
+ },
+ "801822": {
+  "visto": 1795977513,
+  "titulo": "Criação de landing page para apresentação profissional e agendamento"
+ },
+ "801813": {
+  "visto": 1795977513,
+  "titulo": "Criação de landing page para escritório de advocacia"
+ },
+ "801806": {
+  "visto": 1795977513,
+  "titulo": "Criar plataforma de limpeza tipo Uber no litoral de SC"
  }
 }
