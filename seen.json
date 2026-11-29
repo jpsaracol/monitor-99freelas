@@ -1,16 +1,4 @@
 {
- "800142": {
-  "visto": 1795327414,
-  "titulo": "Sistema de controle de processo",
-  "aguardando": false,
-  "abre_em": 1795409640,
-  "url": "https://www.99freelas.com.br/project/sistema-de-controle-de-processo-800142",
-  "publicado": 1795323241
- },
- "800129": {
-  "visto": 1795327414,
-  "titulo": "Segurança para site feito com Lovable"
- },
  "800158": {
   "visto": 1795358215,
   "titulo": "Criação de site na área política"
@@ -422,5 +410,9 @@
  "801755": {
   "visto": 1795917269,
   "titulo": "Criação de plataforma de jogos on-line"
+ },
+ "801775": {
+  "visto": 1795946276,
+  "titulo": "Criação e instalação de landing page"
  }
 }
