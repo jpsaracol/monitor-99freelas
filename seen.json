@@ -1,8 +1,4 @@
 {
- "800112": {
-  "visto": 1795305376,
-  "titulo": "Integração do WooCommerce com Infinity Pay"
- },
  "800142": {
   "visto": 1795327414,
   "titulo": "Sistema de controle de processo",
@@ -358,7 +354,7 @@
  "801614": {
   "visto": 1795837573,
   "titulo": "Desenvolvimento de bot para automatizar entradas no Bac Bo via Telegram",
-  "aguardando": true,
+  "aguardando": false,
   "abre_em": 1795910302,
   "url": "https://www.99freelas.com.br/project/desenvolvimento-de-bot-para-automatizar-entradas-no-bac-bo-via-telegram-801614",
   "publicado": 1795823904
@@ -414,5 +410,17 @@
  "801668": {
   "visto": 1795898869,
   "titulo": "Site para marca de residências de alto padrão no Rio e em Atenas"
+ },
+ "801761": {
+  "visto": 1795917269,
+  "titulo": "Configuração de personalizador visual de produtos (Zakeke/Customily)",
+  "aguardando": true,
+  "abre_em": 1795997891,
+  "url": "https://www.99freelas.com.br/project/configuracao-de-personalizador-visual-de-produtos-zakeke-customily-801761",
+  "publicado": 1795911493
+ },
+ "801755": {
+  "visto": 1795917269,
+  "titulo": "Criação de plataforma de jogos on-line"
  }
 }
