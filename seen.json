@@ -1,64 +1,4 @@
 {
- "800320": {
-  "visto": 1795426830,
-  "titulo": "Projeto faculdade atrasado",
-  "aguardando": false,
-  "abre_em": 1795511304,
-  "url": "https://www.99freelas.com.br/project/projeto-faculdade-atrasado-800320",
-  "publicado": 1795424905
- },
- "800304": {
-  "visto": 1795426830,
-  "titulo": "Especialista em WordPress/WooCommerce + meios de pagamento (gateways) para"
- },
- "800556": {
-  "visto": 1795470096,
-  "titulo": "App para rádio (Android/iOS) com link de stream configurável"
- },
- "800478": {
-  "visto": 1795470096,
-  "titulo": "Registros de ponto dos funcionários não sobem para o sistema de ponto"
- },
- "800477": {
-  "visto": 1795470096,
-  "titulo": "Automação e IA (n8n/OpenAI) para 2 agentes de vendas no WhatsApp"
- },
- "800471": {
-  "visto": 1795470096,
-  "titulo": "Desenvolvimento de sistema de atendimento via WhatsApp"
- },
- "800469": {
-  "visto": 1795470096,
-  "titulo": "Configuração de projeto no Canva"
- },
- "800431": {
-  "visto": 1795470096,
-  "titulo": "Relatório para máquina virtual"
- },
- "800427": {
-  "visto": 1795470096,
-  "titulo": "Configuração de loja e integração de fornecedores para dropshipping global"
- },
- "800423": {
-  "visto": 1795470096,
-  "titulo": "Desenvolvedor para integração de sistema médico com IA, API e WhatsApp"
- },
- "800399": {
-  "visto": 1795470096,
-  "titulo": "Criação de HUD, interfaces e identidade visual para servidor de RP"
- },
- "800372": {
-  "visto": 1795470096,
-  "titulo": "Automatização do WhatsApp para atendimento de motos"
- },
- "800313": {
-  "visto": 1795470096,
-  "titulo": "Desenvolvimento de site institucional em WordPress com foco em autoridade"
- },
- "800299": {
-  "visto": 1795470096,
-  "titulo": "Chatbot con IA para integrar WhatsApp y ERP Laravel/MySQL"
- },
  "800572": {
   "visto": 1795498513,
   "titulo": "Suporte para implementação acompanhada de loja na Nuvemshop"
@@ -450,5 +390,65 @@
  "801921": {
   "visto": 1796031243,
   "titulo": "Migração de número WhatsApp Business para a API oficial da Meta"
+ },
+ "802101": {
+  "visto": 1796079284,
+  "titulo": "Criação de site para pedidos em lanchonete"
+ },
+ "802098": {
+  "visto": 1796079284,
+  "titulo": "Desenvolvimento de plataforma SaaS de clube de descontos SVA"
+ },
+ "802080": {
+  "visto": 1796079284,
+  "titulo": "Integração do Olist com Mercado Livre e Shopee"
+ },
+ "802049": {
+  "visto": 1796079284,
+  "titulo": "Configuração de NAS e dublagem por IA"
+ },
+ "802047": {
+  "visto": 1796079284,
+  "titulo": "Automação de assistente com IA no WhatsApp: Make, OpenAI e Google Sheets"
+ },
+ "802035": {
+  "visto": 1796079284,
+  "titulo": "Desenvolvimento de jogo 3D brasileiro em Godot 4"
+ },
+ "802024": {
+  "visto": 1796079284,
+  "titulo": "Protótipo de jogo de tiro Battle Royale mobile em Unity 3D"
+ },
+ "802022": {
+  "visto": 1796079284,
+  "titulo": "Arquitetura de atualização automática para aplicação local"
+ },
+ "802017": {
+  "visto": 1796079284,
+  "titulo": "Monitor de apostas - surebet"
+ },
+ "801999": {
+  "visto": 1796079284,
+  "titulo": "Renovação e modernização do site da empresa"
+ },
+ "801993": {
+  "visto": 1796079284,
+  "titulo": "Criar e configurar uma VM com o VMware"
+ },
+ "801983": {
+  "visto": 1796079284,
+  "titulo": "Publicação e adaptação de aplicação web"
+ },
+ "801971": {
+  "visto": 1796079284,
+  "titulo": "Criação de e-commerce do zero (programação) para perfumes importados"
+ },
+ "801957": {
+  "visto": 1796079284,
+  "titulo": "Redesign de UX/UI para SaaS de pagamentos no Figma"
+ },
+ "801949": {
+  "visto": 1796079284,
+  "titulo": "Desenvolvimento de marketplace para experiências sociais remuneradas"
  }
 }
