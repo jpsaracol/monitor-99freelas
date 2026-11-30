@@ -1,8 +1,4 @@
 {
- "800260": {
-  "visto": 1795397244,
-  "titulo": "Desenvolvimento de plataforma web para comparar preços entre fornecedores"
- },
  "800320": {
   "visto": 1795426830,
   "titulo": "Projeto faculdade atrasado",
@@ -450,5 +446,9 @@
  "801848": {
   "visto": 1795999816,
   "titulo": "Implantação de e-commerce com SEO"
+ },
+ "801921": {
+  "visto": 1796031243,
+  "titulo": "Migração de número WhatsApp Business para a API oficial da Meta"
  }
 }
