@@ -1,8 +1,4 @@
 {
- "800222": {
-  "visto": 1795380604,
-  "titulo": "Desenvolvimento de chatbot com IA Claude para o TikTok"
- },
  "800260": {
   "visto": 1795397244,
   "titulo": "Desenvolvimento de plataforma web para comparar preços entre fornecedores"
@@ -398,7 +394,7 @@
  "801761": {
   "visto": 1795917269,
   "titulo": "Configuração de personalizador visual de produtos (Zakeke/Customily)",
-  "aguardando": true,
+  "aguardando": false,
   "abre_em": 1795997891,
   "url": "https://www.99freelas.com.br/project/configuracao-de-personalizador-visual-de-produtos-zakeke-customily-801761",
   "publicado": 1795911493
@@ -426,5 +422,33 @@
  "801806": {
   "visto": 1795977513,
   "titulo": "Criar plataforma de limpeza tipo Uber no litoral de SC"
+ },
+ "801905": {
+  "visto": 1795999816,
+  "titulo": "Desenvolvimento de aplicativo para gestão de manutenção de compressores"
+ },
+ "801899": {
+  "visto": 1795999816,
+  "titulo": "Otimização e configuração de modpack para Minecraft"
+ },
+ "801890": {
+  "visto": 1795999816,
+  "titulo": "Desenvolvimento de agente de IA para atendimento automatizado via WhatsApp"
+ },
+ "801888": {
+  "visto": 1795999816,
+  "titulo": "Criação de loja virtual premium no Wix com dropshipping"
+ },
+ "801879": {
+  "visto": 1795999816,
+  "titulo": "Landing page com SEO para empresa"
+ },
+ "801863": {
+  "visto": 1795999816,
+  "titulo": "Desenvolvimento de sistema de gestão personalizado com IA"
+ },
+ "801848": {
+  "visto": 1795999816,
+  "titulo": "Implantação de e-commerce com SEO"
  }
 }
