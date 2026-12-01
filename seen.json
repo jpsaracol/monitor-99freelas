@@ -1,12 +1,4 @@
 {
- "800572": {
-  "visto": 1795498513,
-  "titulo": "Suporte para implementação acompanhada de loja na Nuvemshop"
- },
- "800565": {
-  "visto": 1795498513,
-  "titulo": "Atualização de site WordPress, cadastro de produtos e integração de IA"
- },
  "800761": {
   "visto": 1795537746,
   "titulo": "Programador de Software Para atualizar aplicativo"
@@ -450,5 +442,49 @@
  "801949": {
   "visto": 1796079284,
   "titulo": "Desenvolvimento de marketplace para experiências sociais remuneradas"
+ },
+ "802170": {
+  "visto": 1796124870,
+  "titulo": "Design de site na NuvemShop"
+ },
+ "802169": {
+  "visto": 1796124870,
+  "titulo": "Criação de website para empresa com IA para consulta de viabilidade técnica"
+ },
+ "802168": {
+  "visto": 1796124870,
+  "titulo": "Configurar o Zabbix para monitoramento de OLT e rede",
+  "aguardando": true,
+  "abre_em": 1796187194,
+  "url": "https://www.99freelas.com.br/project/configurar-o-zabbix-para-monitoramento-de-olt-e-rede-802168",
+  "publicado": 1796100795
+ },
+ "802164": {
+  "visto": 1796124870,
+  "titulo": "Aplicativo para Android e iPhone para empresa de internet"
+ },
+ "802143": {
+  "visto": 1796124870,
+  "titulo": "Desenvolvimento de site one page com sistema de pré-matrícula"
+ },
+ "802135": {
+  "visto": 1796124870,
+  "titulo": "Plataforma SaaS de gestão financeira familiar"
+ },
+ "802127": {
+  "visto": 1796124870,
+  "titulo": "Plataforma de e-commerce para clube de assinatura"
+ },
+ "802117": {
+  "visto": 1796124870,
+  "titulo": "Aula de SEO com Claude - agente e automação"
+ },
+ "802114": {
+  "visto": 1796124870,
+  "titulo": "Plataforma inteligente de automação para agências de marketing"
+ },
+ "802113": {
+  "visto": 1796124870,
+  "titulo": "Criação de site para negócio digital"
  }
 }
