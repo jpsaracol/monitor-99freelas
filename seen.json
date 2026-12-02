@@ -1,68 +1,4 @@
 {
- "800761": {
-  "visto": 1795537746,
-  "titulo": "Programador de Software Para atualizar aplicativo"
- },
- "800743": {
-  "visto": 1795537746,
-  "titulo": "Site para divulgar jogo online"
- },
- "800740": {
-  "visto": 1795537746,
-  "titulo": "Desenvolvimento de plataforma em Laravel com agentes de IA, WhatsApp e CRM"
- },
- "800724": {
-  "visto": 1795537746,
-  "titulo": "Estruturação e manutenção de aplicativo"
- },
- "800698": {
-  "visto": 1795537746,
-  "titulo": "Criação de site institucional para clínica médica"
- },
- "800697": {
-  "visto": 1795537746,
-  "titulo": "App Android e iOS com assinaturas e painel administrativo"
- },
- "800701": {
-  "visto": 1795537746,
-  "titulo": "Correção de erros no plugin Amelia"
- },
- "800670": {
-  "visto": 1795537746,
-  "titulo": "Desenvolvimento full stack de sistema web para gestão de frotas"
- },
- "800885": {
-  "visto": 1795568486,
-  "titulo": "Site de compra e venda +18 com proteções"
- },
- "800872": {
-  "visto": 1795568486,
-  "titulo": "Jogo de álbum de figurinhas de filmes e séries para jogo de celular"
- },
- "800866": {
-  "visto": 1795568486,
-  "titulo": "Odoo: formatação e implementação"
- },
- "800840": {
-  "visto": 1795568486,
-  "titulo": "Solução de realidade aumentada para publicação no site"
- },
- "800826": {
-  "visto": 1795568486,
-  "titulo": "Desenvolvimento de chatbot com inteligência artificial para e-commerce"
- },
- "800787": {
-  "visto": 1795568486,
-  "titulo": "Suporte técnico de TI presencial (São Paulo/SP)"
- },
- "800783": {
-  "visto": 1795568486,
-  "titulo": "Migração do Odoo Online para VPS Hostinger com recuperação de backups"
- },
- "800765": {
-  "visto": 1795568486,
-  "titulo": "Aplicativo marketplace de compra e venda"
- },
  "800922": {
   "visto": 1795600331,
   "titulo": "Manutenção/atualização de site sob demanda (serviço permanente)."
@@ -454,7 +390,7 @@
  "802168": {
   "visto": 1796124870,
   "titulo": "Configurar o Zabbix para monitoramento de OLT e rede",
-  "aguardando": true,
+  "aguardando": false,
   "abre_em": 1796187194,
   "url": "https://www.99freelas.com.br/project/configurar-o-zabbix-para-monitoramento-de-olt-e-rede-802168",
   "publicado": 1796100795
@@ -486,5 +422,69 @@
  "802113": {
   "visto": 1796124870,
   "titulo": "Criação de site para negócio digital"
+ },
+ "802434": {
+  "visto": 1796203673,
+  "titulo": "Configuração de personalizador visual de produtos (Zakeke/Customily)"
+ },
+ "802427": {
+  "visto": 1796203673,
+  "titulo": "Desenvolvimento de monitor de odds esportivas e Surebet"
+ },
+ "802404": {
+  "visto": 1796203673,
+  "titulo": "Automação com IA: editar vídeos longos, Shorts e distribuir multicanal"
+ },
+ "802384": {
+  "visto": 1796203673,
+  "titulo": "Automatização com IA no TikTok"
+ },
+ "802381": {
+  "visto": 1796203673,
+  "titulo": "Site para apresentação do meu trabalho"
+ },
+ "802370": {
+  "visto": 1796203673,
+  "titulo": "Implantação e hospedagem de aplicação web com login e banco de dados"
+ },
+ "802345": {
+  "visto": 1796203673,
+  "titulo": "Criação de loja virtual na Nuvemshop"
+ },
+ "802343": {
+  "visto": 1796203673,
+  "titulo": "Criação de loja de e-commerce"
+ },
+ "802337": {
+  "visto": 1796203673,
+  "titulo": "Criação de site One Page para loja"
+ },
+ "802307": {
+  "visto": 1796203673,
+  "titulo": "Montagem de loja em marketplace"
+ },
+ "802275": {
+  "visto": 1796203673,
+  "titulo": "Abrir loja em plataformas e cadastrar produtos"
+ },
+ "802271": {
+  "visto": 1796203673,
+  "titulo": "Automação de notícias para site e integração com redes sociais"
+ },
+ "802231": {
+  "visto": 1796203673,
+  "titulo": "Dashboard de vendas para o time comercial"
+ },
+ "802223": {
+  "visto": 1796203673,
+  "titulo": "Loja virtual de retratos e esculturas personalizadas de pets"
+ },
+ "802216": {
+  "visto": 1796203673,
+  "titulo": "Migração de site"
+ },
+ "802215": {
+  "visto": 1796203673,
+  "titulo": "Criar e configurar de 1 a 3 blogs prontos para uso"
  }
 }
