@@ -1,108 +1,4 @@
 {
- "800922": {
-  "visto": 1795600331,
-  "titulo": "Manutenção/atualização de site sob demanda (serviço permanente)."
- },
- "800917": {
-  "visto": 1795600331,
-  "titulo": "Desenvolvimento de sistemas personalizados e sites",
-  "aguardando": false,
-  "abre_em": 1795665590,
-  "url": "https://www.99freelas.com.br/project/desenvolvimento-de-sistemas-personalizados-e-sites-800917",
-  "publicado": 1795579192
- },
- "800906": {
-  "visto": 1795600331,
-  "titulo": "Publicar app Android na Google Play + RevenueCat e Firebase"
- },
- "800888": {
-  "visto": 1795600331,
-  "titulo": "Site para barbearia com agendamento online"
- },
- "801066": {
-  "visto": 1795636137,
-  "titulo": "IA para monitorar e responder directs do Instagram"
- },
- "801061": {
-  "visto": 1795636137,
-  "titulo": "Sistema de rastreamento de veículos"
- },
- "801050": {
-  "visto": 1795636137,
-  "titulo": "Criação de site institucional"
- },
- "801047": {
-  "visto": 1795636137,
-  "titulo": "Redesign de telas para SaaS de checkout e pagamentos"
- },
- "801040": {
-  "visto": 1795636137,
-  "titulo": "Conectar Meta, Google e LinkedIn ao Codex, Grok e Claude"
- },
- "801041": {
-  "visto": 1795636137,
-  "titulo": "Criação de landing page com integração à Hostinger e ao Registro.br"
- },
- "801038": {
-  "visto": 1795636137,
-  "titulo": "Automação de fluxo para cálculo de obsoleto"
- },
- "801014": {
-  "visto": 1795636137,
-  "titulo": "Plataforma de delivery: revisão de segurança"
- },
- "801009": {
-  "visto": 1795636137,
-  "titulo": "Finalização de SaaS com Evolution API, Telegram, Meta e deploy"
- },
- "801006": {
-  "visto": 1795636137,
-  "titulo": "Bot de alerta de anúncios da OLX e do Facebook Marketplace no Telegram"
- },
- "801001": {
-  "visto": 1795636137,
-  "titulo": "Atualização de site no Lovable com checkout do Mercado Pago"
- },
- "800979": {
-  "visto": 1795636137,
-  "titulo": "Criação de site em WordPress"
- },
- "800974": {
-  "visto": 1795636137,
-  "titulo": "Homologação com iFood para plataforma de delivery"
- },
- "800954": {
-  "visto": 1795636137,
-  "titulo": "Agente de atendimento para restaurante no WhatsApp"
- },
- "800953": {
-  "visto": 1795636137,
-  "titulo": "Criação e reformulação de site para empresa de consórcios"
- },
- "800909": {
-  "visto": 1795636137,
-  "titulo": "Workflow automatizado para geração de vídeos no ComfyUI"
- },
- "801160": {
-  "visto": 1795660927,
-  "titulo": "Criação e automação de plataforma de agendamento"
- },
- "801161": {
-  "visto": 1795660927,
-  "titulo": "Chatbot oficial de WhatsApp"
- },
- "801144": {
-  "visto": 1795660927,
-  "titulo": "Automação de WhatsApp com IA para loja de roupas"
- },
- "801082": {
-  "visto": 1795660927,
-  "titulo": "Desenvolvimento de módulo de pagamento Banco Inter PJ para Magento 2"
- },
- "801194": {
-  "visto": 1795692708,
-  "titulo": "Implementação de agentes autônomos na nuvem com Claude"
- },
  "801383": {
   "visto": 1795725219,
   "titulo": "Desenvolvimento de site para empresa"
@@ -486,5 +382,77 @@
  "802215": {
   "visto": 1796203673,
   "titulo": "Criar e configurar de 1 a 3 blogs prontos para uso"
+ },
+ "802746": {
+  "visto": 1796299088,
+  "titulo": "Criação de secretária virtual com IA no WhatsApp"
+ },
+ "802727": {
+  "visto": 1796299088,
+  "titulo": "Ajuda para pagamento na App Store brasileira"
+ },
+ "802723": {
+  "visto": 1796299088,
+  "titulo": "E-commerce para sex shop online"
+ },
+ "802702": {
+  "visto": 1796299088,
+  "titulo": "Desenvolvimento de SaaS com integração de IA e banco de dados"
+ },
+ "802688": {
+  "visto": 1796299088,
+  "titulo": "Criação de site para apresentar fechaduras para hotelaria"
+ },
+ "802680": {
+  "visto": 1796299088,
+  "titulo": "Criação de site e loja virtual"
+ },
+ "802677": {
+  "visto": 1796299088,
+  "titulo": "Configuração e otimização de loja Shopify com AutoDS"
+ },
+ "802656": {
+  "visto": 1796299088,
+  "titulo": "Desenvolvimento web e e-commerce com integração entre sistemas"
+ },
+ "802626": {
+  "visto": 1796299088,
+  "titulo": "Desenvolvimento de aplicativo PWA com IA para reconhecimento de alimentos"
+ },
+ "802622": {
+  "visto": 1796299088,
+  "titulo": "Criação e publicação de uma landing page"
+ },
+ "802618": {
+  "visto": 1796299088,
+  "titulo": "Desenvolvimento de assistente com IA (chatbot RAG) para aplicação web"
+ },
+ "802584": {
+  "visto": 1796299088,
+  "titulo": "Sistemas multinível, unilevel e binário"
+ },
+ "802583": {
+  "visto": 1796299088,
+  "titulo": "Site para venda de agente de IA"
+ },
+ "802536": {
+  "visto": 1796299088,
+  "titulo": "Finalizar e publicar app web com IA (Google AI Studio)"
+ },
+ "802522": {
+  "visto": 1796299088,
+  "titulo": "Redesign de UI/UX para SaaS de pagamentos e checkout transparente"
+ },
+ "802520": {
+  "visto": 1796299088,
+  "titulo": "Otimização, performance e escala de SaaS multitenant"
+ },
+ "802495": {
+  "visto": 1796299088,
+  "titulo": "Desenvolvimento de API para consulta processual no eproc TJSP"
+ },
+ "802494": {
+  "visto": 1796299088,
+  "titulo": "QA tester - testes completos e validação de plataforma SaaS pré-lançamento"
  }
 }
