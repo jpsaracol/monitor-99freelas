@@ -1,36 +1,4 @@
 {
- "801383": {
-  "visto": 1795725219,
-  "titulo": "Desenvolvimento de site para empresa"
- },
- "801358": {
-  "visto": 1795725219,
-  "titulo": "Desenvolvimento de site institucional responsivo"
- },
- "800795": {
-  "visto": 1795725219,
-  "titulo": "Sistema de automatização de WhatsApp"
- },
- "801450": {
-  "visto": 1795749457,
-  "titulo": "Sistema financeiro python banco de dados",
-  "aguardando": false,
-  "abre_em": 1795834918,
-  "url": "https://www.99freelas.com.br/project/sistema-financeiro-python-banco-de-dados-801450",
-  "publicado": 1795748519
- },
- "801439": {
-  "visto": 1795749457,
-  "titulo": "Criação de protótipo navegável de aplicativo imobiliário"
- },
- "801433": {
-  "visto": 1795749457,
-  "titulo": "Robô para pegar cargas em aplicativo específico"
- },
- "801417": {
-  "visto": 1795749457,
-  "titulo": "Otimização de e-commerce Nuvemshop - UX/UI, CRO e web design"
- },
  "801490": {
   "visto": 1795784291,
   "titulo": "Criação e implantação de ecossistema de vendas digital"
@@ -454,5 +422,73 @@
  "802494": {
   "visto": 1796299088,
   "titulo": "QA tester - testes completos e validação de plataforma SaaS pré-lançamento"
+ },
+ "802985": {
+  "visto": 1796370309,
+  "titulo": "Cardápio delivery Ifood e 99food",
+  "aguardando": true,
+  "abre_em": 1796452185,
+  "url": "https://www.99freelas.com.br/project/cardapio-delivery-ifood-e-99food-802985",
+  "publicado": 1796365786
+ },
+ "802971": {
+  "visto": 1796370309,
+  "titulo": "Reestruturação do fluxo de pagamentos Pix e integração com Asaas"
+ },
+ "802966": {
+  "visto": 1796370309,
+  "titulo": "Teste de sistema de gestão e agendamento para profissionais da beleza",
+  "aguardando": true,
+  "abre_em": 1796433970,
+  "url": "https://www.99freelas.com.br/project/teste-de-sistema-de-gestao-e-agendamento-para-profissionais-da-beleza-802966",
+  "publicado": 1796347571
+ },
+ "802962": {
+  "visto": 1796370309,
+  "titulo": "Gerador de relatórios Pixel Perfect com precisão tipográfica"
+ },
+ "802957": {
+  "visto": 1796370309,
+  "titulo": "Protótipo de jogo de terror 3D na Unreal Engine 5"
+ },
+ "802939": {
+  "visto": 1796370309,
+  "titulo": "Desenvolvimento de landing page para serviços"
+ },
+ "802913": {
+  "visto": 1796370309,
+  "titulo": "Desenvolvimento e arquitetura da plataforma - MVP Web"
+ },
+ "802909": {
+  "visto": 1796370309,
+  "titulo": "Publicação de app na Google Play"
+ },
+ "802903": {
+  "visto": 1796370309,
+  "titulo": "Criar plataforma de IA para geração de vídeos e design"
+ },
+ "802892": {
+  "visto": 1796370309,
+  "titulo": "Criação de dashboard no Looker Studio"
+ },
+ "802869": {
+  "visto": 1796370309,
+  "titulo": "Atendimento e vendas com IA no SendPulse"
+ },
+ "802855": {
+  "visto": 1796370309,
+  "titulo": "Agente de IA trader para mini índice WIN"
+ },
+ "802851": {
+  "visto": 1796370309,
+  "titulo": "Configurar uma loja e criar o site"
+ },
+ "802776": {
+  "visto": 1796370309,
+  "titulo": "Desenvolvimento de sistema web para gestão e prontuário diário de idoso"
+ },
+ "802770": {
+  "visto": 1796370309,
+  "titulo": "Reprodução de software de interação/injeção na memória de jogos"
  }
 }
