@@ -1,12 +1,4 @@
 {
- "801634": {
-  "visto": 1795870030,
-  "titulo": "App de streaming OTT para Android, Android TV, LG e Samsung"
- },
- "801650": {
-  "visto": 1795870030,
-  "titulo": "Instalar o app e integrar IA, WhatsApp, site e Instagram"
- },
  "801737": {
   "visto": 1795898869,
   "titulo": "SIMULADOR ONLINE PARA LOJAS DE CARRO"
@@ -354,7 +346,7 @@
  "802985": {
   "visto": 1796370309,
   "titulo": "Cardápio delivery Ifood e 99food",
-  "aguardando": true,
+  "aguardando": false,
   "abre_em": 1796452185,
   "url": "https://www.99freelas.com.br/project/cardapio-delivery-ifood-e-99food-802985",
   "publicado": 1796365786
@@ -490,5 +482,25 @@
  "803190": {
   "visto": 1796445861,
   "titulo": "Estruturação e arquitetura de software para plataforma digital"
+ },
+ "803233": {
+  "visto": 1796478663,
+  "titulo": "Parceria Fixa com Propósito: Desenvolvedor Pleno (IA + n8n + WhatsApp) Enga"
+ },
+ "803232": {
+  "visto": 1796478663,
+  "titulo": "Configuração de Agente Secretário Familiar por Áudio no WhatsApp (n8n + Sup"
+ },
+ "803227": {
+  "visto": 1796478663,
+  "titulo": "Desenvolvimento de MVP: Secretário Familiar 100% por Voz (Private Label / P"
+ },
+ "803214": {
+  "visto": 1796478663,
+  "titulo": "Redesign UX/UI de aplicativo de gestão financeira"
+ },
+ "803211": {
+  "visto": 1796478663,
+  "titulo": "Desenvolvimento de sistemas exclusivos em Lua, SQL e CEF para MTA:SA"
  }
 }
