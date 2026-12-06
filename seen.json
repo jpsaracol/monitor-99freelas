@@ -1,20 +1,4 @@
 {
- "801824": {
-  "visto": 1795977513,
-  "titulo": "Extensão para Google Chrome (Manifest V3)"
- },
- "801822": {
-  "visto": 1795977513,
-  "titulo": "Criação de landing page para apresentação profissional e agendamento"
- },
- "801813": {
-  "visto": 1795977513,
-  "titulo": "Criação de landing page para escritório de advocacia"
- },
- "801806": {
-  "visto": 1795977513,
-  "titulo": "Criar plataforma de limpeza tipo Uber no litoral de SC"
- },
  "801905": {
   "visto": 1795999816,
   "titulo": "Desenvolvimento de aplicativo para gestão de manutenção de compressores"
@@ -494,5 +478,17 @@
   "abre_em": 1796613020,
   "url": "https://www.99freelas.com.br/project/bot-para-captacao-de-questoes-publicas-803342",
   "publicado": 1796526621
+ },
+ "803409": {
+  "visto": 1796588086,
+  "titulo": "Criação de site para rede studio"
+ },
+ "803385": {
+  "visto": 1796588086,
+  "titulo": "Revisão e auditoria de banco de dados Supabase para plataforma White Label"
+ },
+ "803376": {
+  "visto": 1796588086,
+  "titulo": "Construção de atendimento e reservas no WhatsApp com n8n e Supabase"
  }
 }
