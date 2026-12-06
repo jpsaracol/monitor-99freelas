@@ -1,8 +1,4 @@
 {
- "801775": {
-  "visto": 1795946276,
-  "titulo": "Criação e instalação de landing page"
- },
  "801824": {
   "visto": 1795977513,
   "titulo": "Extensão para Google Chrome (Manifest V3)"
@@ -486,5 +482,17 @@
  "803332": {
   "visto": 1796526128,
   "titulo": "Finalizar aplicativo, corrigir bugs e atrasos e fazer integrações"
+ },
+ "803359": {
+  "visto": 1796558192,
+  "titulo": "Robô Analista Comercial: Monitoramento de Preços de Fornecedores"
+ },
+ "803342": {
+  "visto": 1796558192,
+  "titulo": "Bot para captação de questões publicas",
+  "aguardando": true,
+  "abre_em": 1796613020,
+  "url": "https://www.99freelas.com.br/project/bot-para-captacao-de-questoes-publicas-803342",
+  "publicado": 1796526621
  }
 }
