@@ -1,8 +1,4 @@
 {
- "801921": {
-  "visto": 1796031243,
-  "titulo": "Migração de número WhatsApp Business para a API oficial da Meta"
- },
  "802101": {
   "visto": 1796079284,
   "titulo": "Criação de site para pedidos em lanchonete"
@@ -446,7 +442,7 @@
  "803342": {
   "visto": 1796558192,
   "titulo": "Bot para captação de questões publicas",
-  "aguardando": true,
+  "aguardando": false,
   "abre_em": 1796613020,
   "url": "https://www.99freelas.com.br/project/bot-para-captacao-de-questoes-publicas-803342",
   "publicado": 1796526621
@@ -470,5 +466,25 @@
  "803432": {
   "visto": 1796608535,
   "titulo": "Estruturar o site da loja e comprar domínio"
+ },
+ "803493": {
+  "visto": 1796641881,
+  "titulo": "Geração de vídeo e imagem por IA"
+ },
+ "803501": {
+  "visto": 1796641881,
+  "titulo": "Criação de app para anexar e filtrar arquivos"
+ },
+ "803489": {
+  "visto": 1796641881,
+  "titulo": "Robô de automação para opções binárias com Lua e fractal de 3 velas",
+  "aguardando": true,
+  "abre_em": 1796698002,
+  "url": "https://www.99freelas.com.br/project/robo-de-automacao-para-opcoes-binarias-com-lua-e-fractal-de-3-velas-803489",
+  "publicado": 1796611603
+ },
+ "803486": {
+  "visto": 1796641881,
+  "titulo": "Desenvolvimento de plataforma SaaS de cardápio digital e gestão de pedidos"
  }
 }
