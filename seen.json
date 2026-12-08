@@ -1,64 +1,4 @@
 {
- "802101": {
-  "visto": 1796079284,
-  "titulo": "Criação de site para pedidos em lanchonete"
- },
- "802098": {
-  "visto": 1796079284,
-  "titulo": "Desenvolvimento de plataforma SaaS de clube de descontos SVA"
- },
- "802080": {
-  "visto": 1796079284,
-  "titulo": "Integração do Olist com Mercado Livre e Shopee"
- },
- "802049": {
-  "visto": 1796079284,
-  "titulo": "Configuração de NAS e dublagem por IA"
- },
- "802047": {
-  "visto": 1796079284,
-  "titulo": "Automação de assistente com IA no WhatsApp: Make, OpenAI e Google Sheets"
- },
- "802035": {
-  "visto": 1796079284,
-  "titulo": "Desenvolvimento de jogo 3D brasileiro em Godot 4"
- },
- "802024": {
-  "visto": 1796079284,
-  "titulo": "Protótipo de jogo de tiro Battle Royale mobile em Unity 3D"
- },
- "802022": {
-  "visto": 1796079284,
-  "titulo": "Arquitetura de atualização automática para aplicação local"
- },
- "802017": {
-  "visto": 1796079284,
-  "titulo": "Monitor de apostas - surebet"
- },
- "801999": {
-  "visto": 1796079284,
-  "titulo": "Renovação e modernização do site da empresa"
- },
- "801993": {
-  "visto": 1796079284,
-  "titulo": "Criar e configurar uma VM com o VMware"
- },
- "801983": {
-  "visto": 1796079284,
-  "titulo": "Publicação e adaptação de aplicação web"
- },
- "801971": {
-  "visto": 1796079284,
-  "titulo": "Criação de e-commerce do zero (programação) para perfumes importados"
- },
- "801957": {
-  "visto": 1796079284,
-  "titulo": "Redesign de UX/UI para SaaS de pagamentos no Figma"
- },
- "801949": {
-  "visto": 1796079284,
-  "titulo": "Desenvolvimento de marketplace para experiências sociais remuneradas"
- },
  "802170": {
   "visto": 1796124870,
   "titulo": "Design de site na NuvemShop"
@@ -486,5 +426,57 @@
  "803486": {
   "visto": 1796641881,
   "titulo": "Desenvolvimento de plataforma SaaS de cardápio digital e gestão de pedidos"
+ },
+ "803689": {
+  "visto": 1796689971,
+  "titulo": "Criação de landing page para nutricionista"
+ },
+ "803655": {
+  "visto": 1796689971,
+  "titulo": "Configuração do OBS Studio para videoaulas e lives no YouTube",
+  "aguardando": true,
+  "abre_em": 1796758285,
+  "url": "https://www.99freelas.com.br/project/configuracao-do-obs-studio-para-videoaulas-e-lives-no-youtube-803655",
+  "publicado": 1796671886
+ },
+ "803649": {
+  "visto": 1796689971,
+  "titulo": "Desenvolvimento de sistema de integração ERP Macle + Tray via API"
+ },
+ "803625": {
+  "visto": 1796689971,
+  "titulo": "Construção de site com banco de dados para veículos"
+ },
+ "803617": {
+  "visto": 1796689971,
+  "titulo": "Desenvolver MVP de marketplace de café especial com FlutterFlow e Supabase"
+ },
+ "803576": {
+  "visto": 1796689971,
+  "titulo": "Desenvolvimento de bot personalizado para Discord"
+ },
+ "803550": {
+  "visto": 1796689971,
+  "titulo": "Configuração de loja Shopify para dropshipping em Portugal e Espanha"
+ },
+ "803542": {
+  "visto": 1796689971,
+  "titulo": "Plataforma de jogos psicológicos e neuropsicológicos"
+ },
+ "803527": {
+  "visto": 1796689971,
+  "titulo": "Desenvolvimento de robô/API para consulta processual no EPROC TJMS"
+ },
+ "803520": {
+  "visto": 1796689971,
+  "titulo": "Criação de site para clínica"
+ },
+ "803521": {
+  "visto": 1796689971,
+  "titulo": "Testes de QA e UX em software de CRM com IA antes do lançamento"
+ },
+ "803514": {
+  "visto": 1796689971,
+  "titulo": "Desenvolvimento de plataforma de literatura e entretenimento adulto (18+)"
  }
 }
