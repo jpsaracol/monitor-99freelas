@@ -418,7 +418,7 @@
  "803489": {
   "visto": 1796641881,
   "titulo": "Robô de automação para opções binárias com Lua e fractal de 3 velas",
-  "aguardando": true,
+  "aguardando": false,
   "abre_em": 1796698002,
   "url": "https://www.99freelas.com.br/project/robo-de-automacao-para-opcoes-binarias-com-lua-e-fractal-de-3-velas-803489",
   "publicado": 1796611603
@@ -478,5 +478,21 @@
  "803514": {
   "visto": 1796689971,
   "titulo": "Desenvolvimento de plataforma de literatura e entretenimento adulto (18+)"
+ },
+ "803774": {
+  "visto": 1796728695,
+  "titulo": "Sistema saas Comite Voz do Prédio"
+ },
+ "803764": {
+  "visto": 1796728695,
+  "titulo": "Eu quero trabalhar com alguèm como frilance se alguèm aceitar me avisa."
+ },
+ "803736": {
+  "visto": 1796728695,
+  "titulo": "Adicionar quatro motos ao jogo em Godot 4.8"
+ },
+ "803720": {
+  "visto": 1796728695,
+  "titulo": "Marketplace social para vídeos de stories"
  }
 }
