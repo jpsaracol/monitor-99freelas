@@ -1,48 +1,4 @@
 {
- "802170": {
-  "visto": 1796124870,
-  "titulo": "Design de site na NuvemShop"
- },
- "802169": {
-  "visto": 1796124870,
-  "titulo": "Criação de website para empresa com IA para consulta de viabilidade técnica"
- },
- "802168": {
-  "visto": 1796124870,
-  "titulo": "Configurar o Zabbix para monitoramento de OLT e rede",
-  "aguardando": false,
-  "abre_em": 1796187194,
-  "url": "https://www.99freelas.com.br/project/configurar-o-zabbix-para-monitoramento-de-olt-e-rede-802168",
-  "publicado": 1796100795
- },
- "802164": {
-  "visto": 1796124870,
-  "titulo": "Aplicativo para Android e iPhone para empresa de internet"
- },
- "802143": {
-  "visto": 1796124870,
-  "titulo": "Desenvolvimento de site one page com sistema de pré-matrícula"
- },
- "802135": {
-  "visto": 1796124870,
-  "titulo": "Plataforma SaaS de gestão financeira familiar"
- },
- "802127": {
-  "visto": 1796124870,
-  "titulo": "Plataforma de e-commerce para clube de assinatura"
- },
- "802117": {
-  "visto": 1796124870,
-  "titulo": "Aula de SEO com Claude - agente e automação"
- },
- "802114": {
-  "visto": 1796124870,
-  "titulo": "Plataforma inteligente de automação para agências de marketing"
- },
- "802113": {
-  "visto": 1796124870,
-  "titulo": "Criação de site para negócio digital"
- },
  "802434": {
   "visto": 1796203673,
   "titulo": "Configuração de personalizador visual de produtos (Zakeke/Customily)"
@@ -434,7 +390,7 @@
  "803655": {
   "visto": 1796689971,
   "titulo": "Configuração do OBS Studio para videoaulas e lives no YouTube",
-  "aguardando": true,
+  "aguardando": false,
   "abre_em": 1796758285,
   "url": "https://www.99freelas.com.br/project/configuracao-do-obs-studio-para-videoaulas-e-lives-no-youtube-803655",
   "publicado": 1796671886
@@ -494,5 +450,73 @@
  "803720": {
   "visto": 1796728695,
   "titulo": "Marketplace social para vídeos de stories"
+ },
+ "803951": {
+  "visto": 1796769219,
+  "titulo": "Site para vender aulas de reforço escolar",
+  "aguardando": true,
+  "abre_em": 1796855555,
+  "url": "https://www.99freelas.com.br/project/site-para-vender-aulas-de-reforco-escolar-803951",
+  "publicado": 1796769157
+ },
+ "803934": {
+  "visto": 1796769219,
+  "titulo": "Desenvolvimento de site com painel administrativo e formulário"
+ },
+ "803930": {
+  "visto": 1796769219,
+  "titulo": "Criação de site comercial no Wix"
+ },
+ "803923": {
+  "visto": 1796769219,
+  "titulo": "Sistema de gestão escolar"
+ },
+ "803882": {
+  "visto": 1796769219,
+  "titulo": "Empacotamento e publicação de aplicativo na Play Store"
+ },
+ "803888": {
+  "visto": 1796769219,
+  "titulo": "Criação de aplicativo IPTV para Roku"
+ },
+ "803886": {
+  "visto": 1796769219,
+  "titulo": "Sistema de Duplo Green para arbitragem esportiva"
+ },
+ "803881": {
+  "visto": 1796769219,
+  "titulo": "Web app (PWA) com login e assinatura mensal para motoristas de aplicativo"
+ },
+ "803878": {
+  "visto": 1796769219,
+  "titulo": "Manutenção de assistente virtual de advocacia e criação de páginas e rotas"
+ },
+ "803845": {
+  "visto": 1796769219,
+  "titulo": "Desenvolvimento de web app (PWA) para geração de vídeos com IA via fal.ai"
+ },
+ "803840": {
+  "visto": 1796769219,
+  "titulo": "Criação de landing page para apresentação profissional e agendamento"
+ },
+ "803838": {
+  "visto": 1796769219,
+  "titulo": "Criação de landing page para advogado"
+ },
+ "803821": {
+  "visto": 1796769219,
+  "titulo": "Desenvolvimento de app de compra e venda de café com FlutterFlow e Supabase"
+ },
+ "803822": {
+  "visto": 1796769219,
+  "titulo": "Robô RPA Integra+ integrado diretamento ao banco de dados"
+ },
+ "803805": {
+  "visto": 1796769219,
+  "titulo": "Criação e otimização de sites"
+ },
+ "803785": {
+  "visto": 1796769219,
+  "titulo": "Cadastrar várias lojas de marketplace no Upsaller"
  }
 }
