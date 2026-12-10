@@ -390,7 +390,7 @@
  "803951": {
   "visto": 1796769219,
   "titulo": "Site para vender aulas de reforço escolar",
-  "aguardando": true,
+  "aguardando": false,
   "abre_em": 1796855555,
   "url": "https://www.99freelas.com.br/project/site-para-vender-aulas-de-reforco-escolar-803951",
   "publicado": 1796769157
@@ -514,5 +514,37 @@
  "804049": {
   "visto": 1796855375,
   "titulo": "Automação diária de dados comerciais com IA e dashboard"
+ },
+ "804317": {
+  "visto": 1796899465,
+  "titulo": "Categorização de notas fiscais através de Importação"
+ },
+ "804299": {
+  "visto": 1796899465,
+  "titulo": "Automação da oficina, ultilizando claude e n8"
+ },
+ "804275": {
+  "visto": 1796899465,
+  "titulo": "Dashboard financeiro para visualizar gastos"
+ },
+ "804254": {
+  "visto": 1796899465,
+  "titulo": "Melhorias e atualizações no site"
+ },
+ "804251": {
+  "visto": 1796899465,
+  "titulo": "Automação de atendimento e agendamento via WhatsApp para clínicas"
+ },
+ "804247": {
+  "visto": 1796899465,
+  "titulo": "Utilizar Portais de venda e Marketplaces"
+ },
+ "804244": {
+  "visto": 1796899465,
+  "titulo": "Desenvolvimento de plataforma de investimentos"
+ },
+ "804242": {
+  "visto": 1796899465,
+  "titulo": "Sistema de espelhamento de sinais"
  }
 }
