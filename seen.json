@@ -1,92 +1,4 @@
 {
- "802985": {
-  "visto": 1796370309,
-  "titulo": "Cardápio delivery Ifood e 99food",
-  "aguardando": false,
-  "abre_em": 1796452185,
-  "url": "https://www.99freelas.com.br/project/cardapio-delivery-ifood-e-99food-802985",
-  "publicado": 1796365786
- },
- "802971": {
-  "visto": 1796370309,
-  "titulo": "Reestruturação do fluxo de pagamentos Pix e integração com Asaas"
- },
- "802966": {
-  "visto": 1796370309,
-  "titulo": "Teste de sistema de gestão e agendamento para profissionais da beleza",
-  "aguardando": false,
-  "abre_em": 1796433970,
-  "url": "https://www.99freelas.com.br/project/teste-de-sistema-de-gestao-e-agendamento-para-profissionais-da-beleza-802966",
-  "publicado": 1796347571
- },
- "802962": {
-  "visto": 1796370309,
-  "titulo": "Gerador de relatórios Pixel Perfect com precisão tipográfica"
- },
- "802957": {
-  "visto": 1796370309,
-  "titulo": "Protótipo de jogo de terror 3D na Unreal Engine 5"
- },
- "802939": {
-  "visto": 1796370309,
-  "titulo": "Desenvolvimento de landing page para serviços"
- },
- "802913": {
-  "visto": 1796370309,
-  "titulo": "Desenvolvimento e arquitetura da plataforma - MVP Web"
- },
- "802909": {
-  "visto": 1796370309,
-  "titulo": "Publicação de app na Google Play"
- },
- "802903": {
-  "visto": 1796370309,
-  "titulo": "Criar plataforma de IA para geração de vídeos e design"
- },
- "802892": {
-  "visto": 1796370309,
-  "titulo": "Criação de dashboard no Looker Studio"
- },
- "802869": {
-  "visto": 1796370309,
-  "titulo": "Atendimento e vendas com IA no SendPulse"
- },
- "802855": {
-  "visto": 1796370309,
-  "titulo": "Agente de IA trader para mini índice WIN"
- },
- "802851": {
-  "visto": 1796370309,
-  "titulo": "Configurar uma loja e criar o site"
- },
- "802776": {
-  "visto": 1796370309,
-  "titulo": "Desenvolvimento de sistema web para gestão e prontuário diário de idoso"
- },
- "802770": {
-  "visto": 1796370309,
-  "titulo": "Reprodução de software de interação/injeção na memória de jogos"
- },
- "803055": {
-  "visto": 1796402535,
-  "titulo": "Programa para gestão de gastos com leitura de extratos e faturas"
- },
- "803019": {
-  "visto": 1796402535,
-  "titulo": "Desenvolvimento de launcher desktop gamer estilo Steam"
- },
- "803006": {
-  "visto": 1796402535,
-  "titulo": "Teste de cadastro em aplicativo"
- },
- "803008": {
-  "visto": 1796402535,
-  "titulo": "Criação de UI/UX design para uma plataforma digital (Web MVP)"
- },
- "802961": {
-  "visto": 1796402535,
-  "titulo": "Personalização de página na Shopee e Mercado Livre"
- },
  "803144": {
   "visto": 1796427220,
   "titulo": "Implementar comparação de jogadores no Ultimate Team"
@@ -522,5 +434,49 @@
  "804315": {
   "visto": 1796961307,
   "titulo": "Criação de loja com identidade visual"
+ },
+ "804690": {
+  "visto": 1797021219,
+  "titulo": "Estruturar e alimentar site"
+ },
+ "804682": {
+  "visto": 1797021219,
+  "titulo": "Criação de site profissional para serviços de saúde"
+ },
+ "804660": {
+  "visto": 1797021219,
+  "titulo": "Sistema completo de fretes e mudanças"
+ },
+ "804659": {
+  "visto": 1797021219,
+  "titulo": "Plataforma de cardápio digital para múltiplos estabelecimentos"
+ },
+ "804657": {
+  "visto": 1797021219,
+  "titulo": "Sistema de venda de ingressos"
+ },
+ "804656": {
+  "visto": 1797021219,
+  "titulo": "Portal imobiliário com mapa, leads, assinatura e chat para corretores"
+ },
+ "804636": {
+  "visto": 1797021219,
+  "titulo": "Site de arquitetura de interiores com portfólio interativo"
+ },
+ "804633": {
+  "visto": 1797021219,
+  "titulo": "Automação de envio de boletos via WhatsApp para carteira"
+ },
+ "804595": {
+  "visto": 1797021219,
+  "titulo": "Automação de cotação de autopeças via WhatsApp com IA e n8n"
+ },
+ "804575": {
+  "visto": 1797021219,
+  "titulo": "Site comparador de preços de materiais odontológicos"
+ },
+ "804545": {
+  "visto": 1797021219,
+  "titulo": "Desenvolvimento de sistema de gestão para comércio e assistência técnica"
  }
 }
