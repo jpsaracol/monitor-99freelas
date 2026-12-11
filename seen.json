@@ -1,76 +1,4 @@
 {
- "802746": {
-  "visto": 1796299088,
-  "titulo": "Criação de secretária virtual com IA no WhatsApp"
- },
- "802727": {
-  "visto": 1796299088,
-  "titulo": "Ajuda para pagamento na App Store brasileira"
- },
- "802723": {
-  "visto": 1796299088,
-  "titulo": "E-commerce para sex shop online"
- },
- "802702": {
-  "visto": 1796299088,
-  "titulo": "Desenvolvimento de SaaS com integração de IA e banco de dados"
- },
- "802688": {
-  "visto": 1796299088,
-  "titulo": "Criação de site para apresentar fechaduras para hotelaria"
- },
- "802680": {
-  "visto": 1796299088,
-  "titulo": "Criação de site e loja virtual"
- },
- "802677": {
-  "visto": 1796299088,
-  "titulo": "Configuração e otimização de loja Shopify com AutoDS"
- },
- "802656": {
-  "visto": 1796299088,
-  "titulo": "Desenvolvimento web e e-commerce com integração entre sistemas"
- },
- "802626": {
-  "visto": 1796299088,
-  "titulo": "Desenvolvimento de aplicativo PWA com IA para reconhecimento de alimentos"
- },
- "802622": {
-  "visto": 1796299088,
-  "titulo": "Criação e publicação de uma landing page"
- },
- "802618": {
-  "visto": 1796299088,
-  "titulo": "Desenvolvimento de assistente com IA (chatbot RAG) para aplicação web"
- },
- "802584": {
-  "visto": 1796299088,
-  "titulo": "Sistemas multinível, unilevel e binário"
- },
- "802583": {
-  "visto": 1796299088,
-  "titulo": "Site para venda de agente de IA"
- },
- "802536": {
-  "visto": 1796299088,
-  "titulo": "Finalizar e publicar app web com IA (Google AI Studio)"
- },
- "802522": {
-  "visto": 1796299088,
-  "titulo": "Redesign de UI/UX para SaaS de pagamentos e checkout transparente"
- },
- "802520": {
-  "visto": 1796299088,
-  "titulo": "Otimização, performance e escala de SaaS multitenant"
- },
- "802495": {
-  "visto": 1796299088,
-  "titulo": "Desenvolvimento de API para consulta processual no eproc TJSP"
- },
- "802494": {
-  "visto": 1796299088,
-  "titulo": "QA tester - testes completos e validação de plataforma SaaS pré-lançamento"
- },
  "802985": {
   "visto": 1796370309,
   "titulo": "Cardápio delivery Ifood e 99food",
@@ -546,5 +474,53 @@
  "804242": {
   "visto": 1796899465,
   "titulo": "Sistema de espelhamento de sinais"
+ },
+ "804535": {
+  "visto": 1796961307,
+  "titulo": "Assessoria contínua em infraestrutura: Proxmox, Ceph, e-mail (Postfix/Dovec",
+  "aguardando": true,
+  "abre_em": 1797044250,
+  "url": "https://www.99freelas.com.br/project/assessoria-continua-em-infraestrutura-proxmox-ceph-e-mail-postfix-dovec-804535",
+  "publicado": 1796957851
+ },
+ "804524": {
+  "visto": 1796961307,
+  "titulo": "Template visual para plataforma EAD em WordPress"
+ },
+ "804518": {
+  "visto": 1796961307,
+  "titulo": "Desenvolvimento Full Stack para evolução de SaaS náutico"
+ },
+ "804516": {
+  "visto": 1796961307,
+  "titulo": "Teste de site com registro de erros"
+ },
+ "804515": {
+  "visto": 1796961307,
+  "titulo": "Criação de landing page para website"
+ },
+ "804486": {
+  "visto": 1796961307,
+  "titulo": "Edição de obras, upload direto de vídeos e integração no estúdio"
+ },
+ "804451": {
+  "visto": 1796961307,
+  "titulo": "Desenvolvimento de jogo educativo em RPG sobre preservação dos rios"
+ },
+ "804442": {
+  "visto": 1796961307,
+  "titulo": "Desenvolvimento de loja virtual de roupas femininas"
+ },
+ "804438": {
+  "visto": 1796961307,
+  "titulo": "Automação de WhatsApp com IA (texto e áudio), Google Agenda e Planilhas"
+ },
+ "804343": {
+  "visto": 1796961307,
+  "titulo": "Script em Python para jogar automaticamente um jogo idle na web"
+ },
+ "804315": {
+  "visto": 1796961307,
+  "titulo": "Criação de loja com identidade visual"
  }
 }
