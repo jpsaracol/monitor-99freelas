@@ -1,56 +1,4 @@
 {
- "803144": {
-  "visto": 1796427220,
-  "titulo": "Implementar comparação de jogadores no Ultimate Team"
- },
- "803131": {
-  "visto": 1796427220,
-  "titulo": "Análise de software, drivers em kernel e auditoria de código"
- },
- "803118": {
-  "visto": 1796427220,
-  "titulo": "Desbloqueio de WABA e ativação da API oficial do WhatsApp (Erro 141014)"
- },
- "803098": {
-  "visto": 1796427220,
-  "titulo": "Desenvolvimento de driver em kernel"
- },
- "803095": {
-  "visto": 1796427220,
-  "titulo": "Teste do cadastro com três participantes"
- },
- "803084": {
-  "visto": 1796427220,
-  "titulo": "Desenvolver um editor de imagens com inteligência artificial"
- },
- "803062": {
-  "visto": 1796427220,
-  "titulo": "Publicação de app na App Store"
- },
- "803089": {
-  "visto": 1796427220,
-  "titulo": "Desenvolvimento de plataforma web de entretenimento adulto (18+)"
- },
- "803086": {
-  "visto": 1796427220,
-  "titulo": "Desenvolvimento de site institucional para clínica médica"
- },
- "803201": {
-  "visto": 1796445861,
-  "titulo": "Desarrollo de plataforma digital automatizada con e-commerce, Crm e Ia"
- },
- "803198": {
-  "visto": 1796445861,
-  "titulo": "Plataforma de imoveis com inteligencia artificial"
- },
- "803196": {
-  "visto": 1796445861,
-  "titulo": "IA generativa para influencer virtual"
- },
- "803190": {
-  "visto": 1796445861,
-  "titulo": "Estruturação e arquitetura de software para plataforma digital"
- },
  "803233": {
   "visto": 1796478663,
   "titulo": "Parceria Fixa com Propósito: Desenvolvedor Pleno (IA + n8n + WhatsApp) Enga"
@@ -390,7 +338,7 @@
  "804535": {
   "visto": 1796961307,
   "titulo": "Assessoria contínua em infraestrutura: Proxmox, Ceph, e-mail (Postfix/Dovec",
-  "aguardando": true,
+  "aguardando": false,
   "abre_em": 1797044250,
   "url": "https://www.99freelas.com.br/project/assessoria-continua-em-infraestrutura-proxmox-ceph-e-mail-postfix-dovec-804535",
   "publicado": 1796957851
@@ -478,5 +426,33 @@
  "804545": {
   "visto": 1797021219,
   "titulo": "Desenvolvimento de sistema de gestão para comércio e assistência técnica"
+ },
+ "804768": {
+  "visto": 1797072310,
+  "titulo": "Desenvolvimento de sistema de captação e automação de audiência digital"
+ },
+ "804736": {
+  "visto": 1797072310,
+  "titulo": "Robô de automação de sinais",
+  "aguardando": true,
+  "abre_em": 1797125680,
+  "url": "https://www.99freelas.com.br/project/robo-de-automacao-de-sinais-804736",
+  "publicado": 1797039281
+ },
+ "804731": {
+  "visto": 1797072310,
+  "titulo": "Automação predial com Home Assistant"
+ },
+ "804716": {
+  "visto": 1797072310,
+  "titulo": "Sistema de opções binárias"
+ },
+ "804706": {
+  "visto": 1797072310,
+  "titulo": "Desenvolvimento de plataforma EAD completa"
+ },
+ "804705": {
+  "visto": 1797072310,
+  "titulo": "Desenvolvimento de plataforma de opções binárias"
  }
 }
